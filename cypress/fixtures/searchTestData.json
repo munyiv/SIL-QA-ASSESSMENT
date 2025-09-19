@@ -1,0 +1,34 @@
+{
+  "validSearchTerms": [
+    "accusamus",
+    "acc",
+    "amet",
+    "dolor",
+    "sit"
+  ],
+  "invalidSearchTerms": [
+    "audrey123",
+    "nonexistent",
+    "xyzabc",
+    "@#$%",
+    "verylongsearchtermthatshouldnotmatchanything"
+  ],
+  "specialCharacters": [
+    "@#$%",
+    "!@#$%^&*()",
+    "[]{}|\\:;\"'<>?/",
+    "1234567890"
+  ],
+  "caseVariations": [
+    "ACCUSAMUS",
+    "Accusamus",
+    "aCcUsAmUs"
+  ],
+  "edgeCases": {
+    "emptyString": "",
+    "singleCharacter": "a",
+    "veryLongString": "a".repeat(100),
+    "whitespaceOnly": "   ",
+    "numbersOnly": "12345"
+  }
+}
